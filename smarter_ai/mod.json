@@ -1,0 +1,9 @@
+{
+  "id": "smarter_ai",
+  "name": "Smarter AI",
+  "version": "1.2.0",
+  "author": "Loopy",
+  "description": "Smarter, less predictable trainer AI for DemICE: tactical scoring, varied trainer styles, smarter healing and switching. Designed to complement HardMode; supports KIF: Elite Redux.",
+  "scripts": ["main.rb"],
+  "load_after": ["kif_er"]
+}
