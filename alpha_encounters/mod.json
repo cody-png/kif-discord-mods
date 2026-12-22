@@ -1,0 +1,116 @@
+{
+  "name": "Alpha Encounters",
+  "id": "alpha_encounters",
+  "version": "1.5.5",
+  "author": "CharmingLoopy",
+  "description": "Adds catchable alpha pokemon.",
+  "tags": ["Difficulty", "Gameplay", "Content"],
+  "dependencies": [],
+  "incompatible": [],
+  "settings": [
+    {
+      "key": "alpha_encounterchance",
+      "label": "Alpha Encounter Chance",
+      "type": "int",
+      "default": 1,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "key": "alpha_trainer",
+      "label": "Trainer Alphas",
+      "type": "bool",
+      "default": true
+    },
+    {
+      "key": "alpha_trainerchance",
+      "label": "Trainer Alpha Pokemon Chance",
+      "type": "int",
+      "default": 1,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "key": "alpha_evolved_form_chance",
+      "label": "Alpha Evolved Form Chance",
+      "type": "int",
+      "default": 5,
+      "min": 0,
+      "max": 100
+    },
+    {
+      "key": "alpha_escort_chance",
+      "label": "Alpha Escort Chance",
+      "type": "int",
+      "default": 20,
+      "min": 0,
+      "max": 100
+    },
+    {
+      "key": "alpha_escort_second_chance",
+      "label": "Second Escort Chance",
+      "type": "int",
+      "default": 10,
+      "min": 0,
+      "max": 100
+    },
+    {
+      "key": "alpha_defeat_to_catch",
+      "label": "Defeat Alphas to Catch",
+      "type": "bool",
+      "default": true
+    },
+    {
+      "key": "alpha_catch_throws",
+      "label": "Alpha Catch Throws",
+      "type": "int",
+      "default": 3,
+      "min": 1,
+      "max": 10
+    },
+    {
+      "key": "alpha_min_catch_rate",
+      "label": "Alpha Min Catch Rate",
+      "type": "int",
+      "default": 100,
+      "min": 1,
+      "max": 255
+    },
+    {
+      "key": "alpha_stat_boost",
+      "label": "Alpha Stat Boost",
+      "type": "int",
+      "default": 25,
+      "min": 0,
+      "max": 100
+    },
+    {
+      "key": "alpha_hp_boost",
+      "label": "Alpha HP Boost",
+      "type": "int",
+      "default": 45,
+      "min": 0,
+      "max": 100
+    },
+    {
+      "key": "alpha_natural_adaptability",
+      "label": "Alpha Natural Adaptability",
+      "type": "bool",
+      "default": true
+    },
+    {
+      "key": "alpha_weak_technician",
+      "label": "Alpha Weak Technician",
+      "type": "bool",
+      "default": true
+    },
+    {
+      "key": "alpha_mid_evolve",
+      "label": "Alpha Mid-Battle Evolution",
+      "type": "bool",
+      "default": true
+    }
+  ],
+  "scripts": ["Bootstrap.rb"],
+  "icon": "icon.png"
+}

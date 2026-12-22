@@ -1,0 +1,16 @@
+{
+  "alpha_encounterchance": 1,
+  "alpha_trainer": true,
+  "alpha_trainerchance": 1,
+  "alpha_evolved_form_chance": 5,
+  "alpha_escort_chance": 20,
+  "alpha_escort_second_chance": 10,
+  "alpha_defeat_to_catch": true,
+  "alpha_catch_throws": 3,
+  "alpha_min_catch_rate": 100,
+  "alpha_stat_boost": 25,
+  "alpha_hp_boost": 45,
+  "alpha_natural_adaptability": true,
+  "alpha_weak_technician": true,
+  "alpha_mid_evolve": true
+}
